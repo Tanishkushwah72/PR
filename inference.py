@@ -8,7 +8,7 @@ from openai import OpenAI
 API_BASE_URL = os.environ.get("API_BASE_URL")
 API_KEY = os.environ.get("API_KEY")
 MODEL_NAME = os.environ.get("MODEL_NAME", "gpt-3.5-turbo")
-SPACE_URL = os.environ.get("SPACE_URL", "http://localhost:7860")
+SPACE_URL = os.environ.get("SPACE_URL", "https://tanishkushwah72-verity-human-verification.hf.space")
 
 def log_start(task, env, model):
     print(f"[START] {json.dumps({'task': task, 'env': env, 'model': model})}", flush=True)
@@ -115,3 +115,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
